@@ -1,0 +1,50 @@
+name: psx_vision_pro_ultra
+description: Pakistan Stock Exchange's most advanced investment and portfolio analytics terminal.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management & DI
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Firebase Backend
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.3
+  firebase_messaging: ^14.7.10
+  firebase_storage: ^11.5.6
+  
+  # Networking & Local Cache
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  
+  # Visuals & UI Components
+  google_fonts: ^6.1.0
+  fl_chart: ^0.66.0
+  lucide_icons: ^0.257.0
+  shimmer: ^3.0.0
+  glassmorphism: ^3.0.0
+  animations: ^2.0.11
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  # Asset references for Premium UI
+  assets:
+    - assets/banners/
+    - assets/logos/
+    - assets/images/
